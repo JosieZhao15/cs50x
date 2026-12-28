@@ -1,7 +1,7 @@
 #include <cs50.h>
 #include <stdio.h>
 
-int addition(void)
+void addition(void)
 {
     int x = get_int("What's x? ");
     int y = get_int("What's y? ");
@@ -11,7 +11,7 @@ int addition(void)
     printf("%i\n", sum); // string interpolation %i for int, C doesn't have built in string interpolation like Python
 }
 
-int meme(void)
+void meme(void)
 {
     long dollars = 1;
     while (true)
@@ -28,7 +28,7 @@ int meme(void)
     }
 }
 
-int float_truncation(void)
+void float_truncation(void)
 {
     float x = get_int("What's x? ");
     float y = get_int("What's y? ");
