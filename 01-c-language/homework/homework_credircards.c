@@ -1,4 +1,20 @@
-#include <stdio.h>
+/* 
+Task Instruction:
+    - make a program that figures out a credit card number is fake or real using Luhn's Algorithm
+    - ask user to input card number, and keeps asking if the number is negative or 0
+    - output provider names based on the following:
+        - AMEX
+            first 2 digits: 34, 37
+            length: 15
+        - MASTERCARD
+            first 2 digits: 51, 52, 53, 54, or 55
+            length: 16
+        - VISA
+            first 1 digits: 4
+            length: 13, 16
+*/
+
+lude <stdio.h>
 #include <cs50.h>
 
 
