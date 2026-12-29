@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/josiezhao/github_josiezhao15/cs50x/build/01-c-language/homework/homework_creditcard'
+relocations:     []
+...
