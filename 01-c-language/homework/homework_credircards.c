@@ -18,15 +18,20 @@ int main(void)
     }
 
 
+    // Luhn’s Algorithm
     int length = 0;
     int sum = 0;
     long temp = card_number;
 
     while (temp > 0)
     {
-        int digit = temp % 10;
+        int digit = temp % 10; // store last digit of credit card number in variable
 
-        if (length % 2 == 1) 
+        if (length % 2 == 1)
+        // 1st iteration starts with 0 cause first round starts with variable = 0 in line 22, then assigned as 1 end of first iteration
+        // 2nd iteration starts with 1, and 1 % 2 == 1, so this digit multiplies by 2, and the next iteration starts with 2, multiplication is skipped
+        // that's how the program is grabbing every other digit skipping the first one from the right side, based on the number of digits is odd or even
+        // odd length's digit will multiply by 2
         {
             digit = digit * 2;
             if (digit > 9) 
