@@ -1,12 +1,12 @@
 #include <stdio.h>
 #include <cs50.h>
 
-int hello_world(void) {
-    char name = get_char("What's your name? ");
-    printf("%c", name);
+void hello_world(void) {
+    string name = get_string("What's your name? ");
+    printf("Hello, %s!", name);
 }
 
-int bricks(void) {
+void bricks(void) {
     for (int i = 0; i < 3; i++) {
         printf("i is %i\n", i); // see the i value in each iteration, for logical bugs, say if the output should be 2 bricks instead of 3
         printf("#\n");
@@ -22,12 +22,13 @@ void print_column(int height) {
     }
 }
 
-int height(void) {
+void height(void) {
     int h = get_int("Height: ");
     print_column(h);
 }
 
 int main(void) {
+    hello_world();
     bricks();
     height();
     return 0;
