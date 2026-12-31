@@ -26,10 +26,24 @@ void string_example2(void) {
     // because string is an array of char, and each letter has a number value based on Ascii
 }
 
+void array_of_strings(void) {
+
+    string words[2];
+    words[0] = "HI!";
+    words[1] = "BYE!";
+
+    printf("%s\n", words[0]);
+    printf("%s\n", words[1]);
+
+    // print char in a string from the array
+    printf("%c %c %c\n", words[0][0], words[0][1], words[0][2]);
+}
+
 int main(void) {
     example1();
     string_example1();
     string_example2();
+    array_of_strings();
     return 0;
 }
 
